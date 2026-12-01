@@ -1,7 +1,7 @@
 ---
 title: 2026机场推荐：机场梯子、便宜机场与稳定线路选择指南
 date: 2026-02-20 18:20:00
-updated: 2026-11-12 01:00:00
+updated: 2026-12-02 00:00:00
 tags: [机场推荐, 梯子推荐, 机场梯子, 便宜机场, 稳定机场, 高速机场, 性价比机场, 科学上网, 2026机场]
 categories: [机场推荐]
 keywords: 机场推荐, 机场梯子, 便宜机场, 稳定机场, 高速机场, 梯子推荐, 性价比机场, 翻墙VPN, 机场选择, 2026机场
@@ -23,7 +23,7 @@ faq:
 ---
 
 > **信息口径说明**
-> - **最近整理时间**：2026年11月12日
+> - **最近整理时间**：2026年12月2日
 > - 套餐价格、流量、线路和可用地区可能随服务商调整；服务商宣传不等于本站独立实测。
 > - 部分外链含推荐参数。下单前请核对官网套餐、退款规则和隐私政策，不要只依据页面中的历史价格或性能描述。
 
@@ -96,44 +96,44 @@ faq:
 
 | 机场名称 | 最低月费 | 官网 |
 |---------|---------|------|
-| <font color="red">极连云</font> | 8元 60G/月 | [注册](https://haozevpn.jlyvipaff.com/#/?code=6aTAi9bW) |
+| <font color="red">极连云</font> | 8元 60G/月 | [注册](https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW) |
 | <font color="red">光年梯</font> | 7.42元 59G/月(年付) | [注册](https://gnt001.gntvipaff.cc/#/?code=j1ufpE44) |
 | <font color="red">飞猫云</font> | 7元 50G/月(年付) | [注册](https://flycat.flycatvipaff.cc/#/?code=1arEKHqh) |
 | <font color="red">云图</font> | 25元 150G/月 | [注册](https://super.yuntujc.cc/#/register?code=qPHQtI9a) |
-| 9云机场 | 6元 150G/月 | [注册](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
+| 9云机场 | 6元 150G/月 | [注册](https://daoyi.jiuyyq.com) |
 | 极速cloud | 8.9元 100G/月 | [注册](https://august.jsjc456789.com) |
-| 灯塔机场 | 16.6元 120G/月(年付) | [注册](https://www.dengta12.com/reg?ref=DlYrVig6) |
-| 可信云 | 8元 60G/月(年付) | [注册](https://varnexa.kexintttt.xyz/#/register?code=zcjBlIde) |
-| 速界 | 7.5元 50G/月(年付) | [注册](https://trevona.speed-world.cc/#/register?code=r7IOqoY7) |
-| 快狸 | 10元 30G/月(年付) | [注册](https://varnexa.kuailitttt.homes/#/register?code=G56QwHto) |
+| 灯塔机场 | 16.6元 120G/月(年付) | [注册](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web) |
+| 可信云 | 8元 60G/月(年付) | [注册](https://haibing822.kosingaff.com/#/register?code=zcjBlIde) |
+| 速界 | 7.5元 50G/月(年付) | [注册](https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7) |
+| 快狸 | 10元 30G/月(年付) | [注册](https://yyo649929.kuailiaff.com/#/register?code=G56QwHto) |
 | <font color="red">边界云</font> | 12.33元 50G/月(年付) | [注册](https://www.bianjiecloud.com/r/6UQDZT) |
 | 边缘节点 | 9元 45G/月(年付) | [注册](https://zoio.edgenovaaff.cc/#/register?code=Oy1wZvzJ) |
-| Lumina | 10元 200G/月 | [注册](https://luminak.net/?token=lumina#/register?code=dCgHyjFi) |
+| Lumina | 10元 200G/月 | [注册](https://lumina.yakit.de5.net/#/register?code=dCgHyjFi) |
 | 光速云 | 8.25元 59G/月 | [注册](https://kjlq01.gsyvipaff.cc/#/?code=b1OTkTeL) |
 | 星岛梦 | 16元 100G/月 | [注册](https://wuyou202001.xdmvipaff.cc/#/?code=olWCiAhj) |
 | 全球云 | 20元 120G/月 | [注册](https://haozevpn.gcvipaff.cc/#/?code=WRQJc2v4) |
-| 瞬云机场 | 8.25元 59G/月(年付) | [注册](https://ccc.jichang.best/#/register?code=o4I4kToe) |
+| 瞬云机场 | 8.25元 59G/月(年付) | [注册](https://ddd.jichang.best/#/register?code=o4I4kToe) |
 | <font color="red">二猫云</font> | 20元 130G/月 | [注册](https://august.ermaoaff.com/#/register?code=EDo6hBTI) |
-| 影子 | 18.8元 150G/月 | [注册](https://www.yingzi01.com/register?code=X7XPN1cS) |
+| 影子 | 18.8元 150G/月 | [注册](https://www.yingzi03.com/register?code=X7XPN1cS) |
 | 拼好连（原Runway Cloud） | 9.9元 100G/月 | [注册](https://sxzofrnamc.runwayhz.com/#/landing?code=A63zaSvx) |
 | 99吧 | 7.5元 66G/月(年付+优惠码) | [注册](https://99ba.net/register?code=Uni7IOJh) |
 | 锦云 | 6元 50G/月 | [注册](https://216.236.63.115/#/register?code=BIGc8qrQ) |
 | 极速云 | 15.99元 1200G/月 | [注册](https://tg.sintotgch.com/#/register?code=RENHYxqv) |
 | 山水云 | 7.33元 64G/月(年付) | [注册](https://47.86.34.254:5210/#/register?code=jkziWeb8) |
-| 秒秒云 | 14元 128G/月 | [注册](https://m1.mouhiojl.com/#/register?code=g3bq7bpK) |
+| 秒秒云 | 14元 128G/月 | [注册](https://141.11.77.26/#/register?code=g3bq7bpK) |
 | Edge-X | 16.8元 100G/月 | [注册](https://edge-invite.net/#/register?code=73ienU2h) |
 | 可达加速器 | 10元 100G/月 | [注册](https://1.mkd997.com/#/register?code=JgTY5JiT) |
-| 迅达VPN | 15元 150G/月 | [注册](https://sulianproxy.com/register?code=lfITU4zy) |
-| 奈云 | 10.6元 168G/月(年付) | [注册](http://6.vip.v2ny.me?path=register&code=A612DB2z) |
+| 迅达VPN | 15元 150G/月 | [注册](https://rcyt.ascsgg.com/register?code=lfITU4zy) |
+| 奈云 | 10.6元 168G/月(年付) | [注册](https://www.anyaff.cc?path=register&code=A612DB2z) |
 | 隐云 | 25元 150G/月 | [注册](https://wkacc.xyz/?code=711d7afb) |
 | 山海机场 | 6元 128G/月 | [注册](https://shanhai.sbs/#/register?code=qVTbPfWP) |
 | 寰宇云 | 套餐与价格请以注册页为准 | [注册](https://hyy.52kok.cn/#/register?code=K6h5VWw2) |
-| lizione | 10元 100G/月 | [注册](https://lizione.vip?path=register&code=Wmf3jYMy) |
+| lizione | 10元 100G/月 | [注册](https://lizione.vip/#/register?code=Wmf3jYMy) |
 | 哆啦A梦 | 10元 100G/月 | [注册](https://store.yyds2-doraemon.site/login/register?invite_code=5VxQMw0k) |
-| 大哥云 | 19.9元 100G/月 | [注册](https://airportgo.org/go.php) |
-| 龙猫云 | 15元 150G/月 | [注册](https://airportgo.org/go.php) |
-| 飞鸟机场（flyingbird） | 15元 100G/月 | [注册](https://airportgo.org/go.php) |
-| 青云梯 | 8元 60G/月(年付) | [注册](https://airportgo.org/go.php) |
+| 大哥云 | 19.9元 100G/月 | [注册](https://aff02.dgy02.com/#/register?code=T0q7hXMH) |
+| 龙猫云 | 15元 150G/月 | [注册](https://inv05.lmaff01.cc/register?aff=fQgKL9YC) |
+| 飞鸟机场（flyingbird） | 15元 100G/月 | [注册](https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl) |
+| 青云梯 | 8元 60G/月(年付) | [注册](https://a09.qytaff02.cc/register?aff=FSYW2vrc) |
 | 花云机场 (FlowerCloud) | 10.6元 20G/月(年付) | [注册](https://api-flowercloud.com/aff.php?aff=16018) |
 
 ---
@@ -142,7 +142,7 @@ faq:
 
 ### 1. 极连云
 
-极连云官网地址：[jlyvipaff.com](https://haozevpn.jlyvipaff.com/#/?code=6aTAi9bW)
+极连云官网地址：[jlyvipaff.com](https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW)
 
 最便宜的订阅有 **8元 60G/月**。
 
@@ -155,7 +155,7 @@ faq:
 | 高级版 | 300G/月 | 25元 | 68元 | 130元 | 228元 |
 | 旗舰版 | 600G/月 | 45元 | 120元 | 230元 | 408元 |
 
-[👉 立即注册极连云](https://haozevpn.jlyvipaff.com/#/?code=6aTAi9bW)
+[👉 立即注册极连云](https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW)
 
 📖 **深度评测**：[极连云怎么样？套餐、线路与适用人群](/2026/11/03/jilianyun-review/)
 
@@ -240,7 +240,7 @@ faq:
 
 ### 5. 9云机场
 
-9云机场官网地址：[888.jiuyundl.com](https://888.jiuyundl.com/#/register?code=50Qzzzh8)
+9云机场官网地址：[daoyi.jiuyyq.com](https://daoyi.jiuyyq.com)
 
 最便宜的订阅有 **招财版 ¥6.00/月付（150G流量）**。
 
@@ -253,14 +253,14 @@ faq:
 
 | 套餐名称 | 价格 | 流量 | 特性 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- |
-| **招财版** | ¥6.00/月 | 150GB/月 | 入门级套餐，日常使用 | [购买链接](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
-| **聚财版** | ¥9.00/月 | 300GB/月 | 标准版，性价比高 | [购买链接](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
-| **旺财版** | ¥16.00/月 | 600GB/月 | 高级版，重度使用 | [购买链接](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
-| **鸿运版** | ¥99.00 | 300GB | 一次性流量包 | [购买链接](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
-| **特惠年付** | ¥99.00/年 | 400GB/月 | 年付优惠，月均¥8.25 | [购买链接](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
-| **特惠季付** | ¥18.00/季 | 200GB/月 | 季付优惠，月均¥6 | [购买链接](https://888.jiuyundl.com/#/register?code=50Qzzzh8) |
+| **招财版** | ¥6.00/月 | 150GB/月 | 入门级套餐，日常使用 | [购买链接](https://daoyi.jiuyyq.com) |
+| **聚财版** | ¥9.00/月 | 300GB/月 | 标准版，性价比高 | [购买链接](https://daoyi.jiuyyq.com) |
+| **旺财版** | ¥16.00/月 | 600GB/月 | 高级版，重度使用 | [购买链接](https://daoyi.jiuyyq.com) |
+| **鸿运版** | ¥99.00 | 300GB | 一次性流量包 | [购买链接](https://daoyi.jiuyyq.com) |
+| **特惠年付** | ¥99.00/年 | 400GB/月 | 年付优惠，月均¥8.25 | [购买链接](https://daoyi.jiuyyq.com) |
+| **特惠季付** | ¥18.00/季 | 200GB/月 | 季付优惠，月均¥6 | [购买链接](https://daoyi.jiuyyq.com) |
 
-[👉 立即注册9云机场](https://888.jiuyundl.com/#/register?code=50Qzzzh8)
+[👉 立即注册9云机场](https://daoyi.jiuyyq.com)
 
 ---
 
@@ -297,7 +297,7 @@ faq:
 
 ### 7. 灯塔机场
 
-灯塔机场官网地址：[dengta12.com](https://www.dengta12.com/reg?ref=DlYrVig6)
+灯塔机场官网地址：[dengta12.com](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web)
 
 最便宜的订阅有 **轻量套餐 ¥30.00/月（年付¥200，折合约16.6元/月）**。
 
@@ -313,18 +313,18 @@ faq:
 
 | 套餐名称 | 价格 | 流量 | 设备限制 | 特性说明 | 购买链接 |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **轻量套餐** | ¥30.00/月（季付¥85 / 年付¥200） | 120GB/月 | 3台设备 | 设备限速150Mbps，全平台节点可用，无退款保障 | [购买链接](https://www.dengta12.com/reg?ref=DlYrVig6) |
-| **VIP套餐** | ¥68.00/月（季付¥168 / 年付¥498） | 300GB/月 | 3台设备 | 设备限速200Mbps，全平台节点可用，24小时退款保障 | [购买链接](https://www.dengta12.com/reg?ref=DlYrVig6) |
-| **SVIP套餐** | ¥138.00/月（季付¥328 / 年付¥798） | 800GB/月 | 6台设备 | 设备限速300Mbps，全平台节点可用，24小时退款保障，如需定制专用节点请联系客服 | [购买链接](https://www.dengta12.com/reg?ref=DlYrVig6) |
-| **无限流量套餐** | ¥288.00/年（限时特惠） | 1.0TB/月 | 3台设备 | 设备限速200Mbps，流量1TB，超过后限速5Mbps不限流量，有效期1年，无退款保障 | [购买链接](https://www.dengta12.com/reg?ref=DlYrVig6) |
+| **轻量套餐** | ¥30.00/月（季付¥85 / 年付¥200） | 120GB/月 | 3台设备 | 设备限速150Mbps，全平台节点可用，无退款保障 | [购买链接](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web) |
+| **VIP套餐** | ¥68.00/月（季付¥168 / 年付¥498） | 300GB/月 | 3台设备 | 设备限速200Mbps，全平台节点可用，24小时退款保障 | [购买链接](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web) |
+| **SVIP套餐** | ¥138.00/月（季付¥328 / 年付¥798） | 800GB/月 | 6台设备 | 设备限速300Mbps，全平台节点可用，24小时退款保障，如需定制专用节点请联系客服 | [购买链接](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web) |
+| **无限流量套餐** | ¥288.00/年（限时特惠） | 1.0TB/月 | 3台设备 | 设备限速200Mbps，流量1TB，超过后限速5Mbps不限流量，有效期1年，无退款保障 | [购买链接](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web) |
 
-[👉 立即注册灯塔机场](https://www.dengta12.com/reg?ref=DlYrVig6)
+[👉 立即注册灯塔机场](https://www.dengta12.com/reg?ref=Fz0wIDwv&utm_source=invite&utm_medium=referral&utm_campaign=web)
 
 ---
 
 ### 8. 可信云
 
-可信云官网地址：[kexintttt.xyz](https://varnexa.kexintttt.xyz/#/register?code=zcjBlIde)
+可信云官网地址：[kosingaff.com](https://haibing822.kosingaff.com/#/register?code=zcjBlIde)
 
 最便宜的订阅有 **8元 60G/月（年付折算，即年费小礼包96元/年）**。
 
@@ -336,13 +336,13 @@ faq:
 | **可信云月付小包** | 60GB/月 | ¥15.00/月 | 不限制设备数，无限速 | 适合月付试用，覆盖60+顶级专线节点 |
 | **基础版 (Basic)** | 150GB/月 | ¥25.00/月 | 不限制设备数，无限速 | 适合主力使用，季付及以上有折扣优惠 |
 
-[👉 立即注册可信云](https://varnexa.kexintttt.xyz/#/register?code=zcjBlIde)
+[👉 立即注册可信云](https://haibing822.kosingaff.com/#/register?code=zcjBlIde)
 
 ---
 
 ### 9. 速界
 
-速界官网地址：[speed-world.cc](https://trevona.speed-world.cc/#/register?code=r7IOqoY7)
+速界官网地址：[speedworldaff.com](https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7)
 
 最便宜的订阅有 **7.5元 50G/月（年付体验包折算，约90元/年）**。
 
@@ -354,13 +354,13 @@ faq:
 | **极速版** | 120GB/月 | ¥25.00/月 | 不限速不限制设备数 | 日常主力首选，多周期优惠方案 |
 | **超速版** | 250GB/月 | ¥50.00/月 | 不限速不限制设备数 | 重度用户/多设备用户首选 |
 
-[👉 立即注册速界](https://trevona.speed-world.cc/#/register?code=r7IOqoY7)
+[👉 立即注册速界](https://everett7623.speedworldaff.com/#/register?code=r7IOqoY7)
 
 ---
 
 ### 10. 快狸
 
-快狸官网地址：[kuailitttt.homes](https://varnexa.kuailitttt.homes/#/register?code=G56QwHto)
+快狸官网地址：[kuailiaff.com](https://yyo649929.kuailiaff.com/#/register?code=G56QwHto)
 
 最便宜的订阅有 **10元 30G/月（森狸年付小套餐，即120元/年）**。
 
@@ -372,7 +372,7 @@ faq:
 | **月狸月付小套餐** | 50GB/月 | ¥15.00/月 | 不限速不限制设备数 | 适合月度试用，重置15元 |
 | **小狸基础版** | 100GB/月 | ¥22.00/月 | 不限速不限制设备数 | 日常主力首选，三周/长期优惠更低 |
 
-[👉 立即注册快狸](https://varnexa.kuailitttt.homes/#/register?code=G56QwHto)
+[👉 立即注册快狸](https://yyo649929.kuailiaff.com/#/register?code=G56QwHto)
 
 ---
 
@@ -417,7 +417,7 @@ faq:
 
 ### 13. Lumina
 
-Lumina官网地址：[luminak.net](https://luminak.net/?token=lumina#/register?code=dCgHyjFi)
+Lumina官网地址：[lumina.yakit.de5.net](https://lumina.yakit.de5.net/#/register?code=dCgHyjFi)
 
 最便宜的订阅有 **10元 200G/月**。
 
@@ -429,7 +429,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 | **Basic** | 200GB/月 | ¥15.00/月 | 不限设备，1000Mbps | GoMAMI HK中转，AnyTLS协议，覆盖香港/日本/新加坡等 |
 | **Premium** | 500GB/月 | ¥30.00/月 | 不限设备，1000Mbps | 进阶三网中转，AnyTLS协议，覆盖34+全球节点 |
 
-[👉 立即注册Lumina](https://luminak.net/?token=lumina#/register?code=dCgHyjFi)
+[👉 立即注册Lumina](https://lumina.yakit.de5.net/#/register?code=dCgHyjFi)
 
 ---
 
@@ -494,7 +494,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 
 ### 17. 瞬云机场
 
-瞬云机场官网地址：[syjccloud.com](https://ccc.jichang.best/#/register?code=o4I4kToe)
+瞬云机场官网地址：[ddd.jichang.best](https://ddd.jichang.best/#/register?code=o4I4kToe)
 
 最便宜的订阅有 **8.25元 59G/月（年付）**。
 
@@ -515,7 +515,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 | **縱橫** | 300G/月 | ¥ 36.00/月 | 适合大多数流媒体爱好者。仅限个人使用，不限速，ANYCAST 高速节点 |
 | **凌霄** | 600G/月 | ¥ 68.00/月 | 大流量及重度办公/下载需求首选。仅限个人使用，不限速，ANYCAST 高速节点 |
 
-[👉 立即注册瞬云机场](https://ccc.jichang.best/#/register?code=o4I4kToe)
+[👉 立即注册瞬云机场](https://ddd.jichang.best/#/register?code=o4I4kToe)
 
 ---
 
@@ -552,7 +552,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 
 ### 19. 影子
 
-影子官网地址：[yingzi01.com](https://www.yingzi01.com/register?code=X7XPN1cS)
+影子官网地址：[yingzi03.com](https://www.yingzi03.com/register?code=X7XPN1cS)
 
 最便宜的订阅有 **18.80元 150G/月**。
 
@@ -564,7 +564,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 | **标准套餐·月付** | 350GB/月 | ¥38.80/月 | 全高速专线IEPL跨境 | 适合中度视频/办公用户首选 |
 | **高级套餐·月付** | 850GB/月 | ¥84.80/月 | 全高速专线IEPL跨境 | 重度下载/团队协作首选 |
 
-[👉 立即注册影子](https://www.yingzi01.com/register?code=X7XPN1cS)
+[👉 立即注册影子](https://www.yingzi03.com/register?code=X7XPN1cS)
 
 ---
 
@@ -681,7 +681,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 
 ### 25. 秒秒云
 
-秒秒云官网地址：[m1.mouhiojl.com](https://m1.mouhiojl.com/#/register?code=g3bq7bpK)
+秒秒云注册入口：[点击前往](https://141.11.77.26/#/register?code=g3bq7bpK)
 
 最便宜的订阅有 **14元 128G/月**。
 
@@ -698,7 +698,7 @@ Lumina（Lumina Airport）是一家主打高性价比、不限设备数量的多
 | 不限时100G | 100G永久 | ¥99/一次性 | 永久有效 |
 | 不限时300G | 300G永久 | ¥268/一次性 | 永久有效 |
 
-[👉 立即注册秒秒云](https://m1.mouhiojl.com/#/register?code=g3bq7bpK)
+[👉 立即注册秒秒云](https://141.11.77.26/#/register?code=g3bq7bpK)
 
 ---
 
@@ -740,7 +740,7 @@ Edge-X 机场是一家提供高品质线路的网络加速提供商，主要采�
 
 ### 28. 迅达VPN
 
-迅达VPN官网地址：[sulianproxy.com](https://sulianproxy.com/register?code=lfITU4zy)
+迅达VPN官网地址：[rcyt.ascsgg.com](https://rcyt.ascsgg.com/register?code=lfITU4zy)
 
 最便宜的订阅有 **15元 150G/月**。
 
@@ -761,13 +761,13 @@ Edge-X 机场是一家提供高品质线路的网络加速提供商，主要采�
 | 迷你包 | 300G | 66元 |
 | 全家桶 | 1200G | 299元 |
 
-[👉 立即注册迅达VPN](https://sulianproxy.com/register?code=lfITU4zy)
+[👉 立即注册迅达VPN](https://rcyt.ascsgg.com/register?code=lfITU4zy)
 
 ---
 
 ### 29. 奈云
 
-奈云机场官网地址：[6.vip.v2ny.me](http://6.vip.v2ny.me?path=register&code=A612DB2z)
+奈云机场官网地址：[anyaff.cc](https://www.anyaff.cc?path=register&code=A612DB2z)
 
 最便宜的订阅有 **10.6元 168G/月（年付）**。
 
@@ -780,7 +780,7 @@ Edge-X 机场是一家提供高品质线路的网络加速提供商，主要采�
 | 专业版 | 888G/月 | 60元 | 40元 |
 | 旗舰版 | 不限流量 | 100元 | 68元 |
 
-[👉 立即注册奈云](http://6.vip.v2ny.me?path=register&code=A612DB2z)
+[👉 立即注册奈云](https://www.anyaff.cc?path=register&code=A612DB2z)
 
 ---
 
@@ -845,7 +845,7 @@ Edge-X 机场是一家提供高品质线路的网络加速提供商，主要采�
 
 ### 32. lizione
 
-lizione官网地址：[lizione.vip](https://lizione.vip?path=register&code=Wmf3jYMy)
+lizione官网地址：[lizione.vip](https://lizione.vip/#/register?code=Wmf3jYMy)
 
 最便宜的订阅有 **10元 100G/月**。
 
@@ -858,7 +858,7 @@ lizione是一家提供优质线路的高性价比机场，采用优质线路架�
 | 🥇 黄金套餐 | 300G/月 | ¥30 |
 | 💎 钻石套餐 | 500G/月 | ¥50 |
 
-[👉 立即注册lizione](https://lizione.vip?path=register&code=Wmf3jYMy)
+[👉 立即注册lizione](https://lizione.vip/#/register?code=Wmf3jYMy)
 
 ---
 
@@ -883,7 +883,7 @@ lizione是一家提供优质线路的高性价比机场，采用优质线路架�
 
 ### 34. 大哥云
 
-大哥云官网地址：[airportgo.org](https://airportgo.org/go.php)
+大哥云官网地址：[dgy02.com](https://aff02.dgy02.com/#/register?code=T0q7hXMH)
 
 最便宜的订阅有 **19.9元 100G/月**。
 
@@ -896,13 +896,13 @@ lizione是一家提供优质线路的高性价比机场，采用优质线路架�
 | 高级版 | 500G/月 | 75元 | 202元 | 382元 | 682元 |
 | 旗舰版 | 1000G/月 | 130元 | 350元 | 663元 | 1183元 |
 
-[👉 立即注册大哥云](https://airportgo.org/go.php)
+[👉 立即注册大哥云](https://aff02.dgy02.com/#/register?code=T0q7hXMH)
 
 ---
 
 ### 35. 龙猫云
 
-龙猫云官网地址：[airportgo.org](https://airportgo.org/go.php)
+龙猫云官网地址：[lmaff01.cc](https://inv05.lmaff01.cc/register?aff=fQgKL9YC)
 
 最便宜的订阅有 **15元 150G/月**。
 
@@ -915,13 +915,13 @@ lizione是一家提供优质线路的高性价比机场，采用优质线路架�
 | 高级版 | 600G/月 | 45元 | 121元 | 229元 | 409元 |
 | 旗舰版 | 1200G/月 | 80元 | 216元 | 409元 | 730元 |
 
-[👉 立即注册龙猫云](https://airportgo.org/go.php)
+[👉 立即注册龙猫云](https://inv05.lmaff01.cc/register?aff=fQgKL9YC)
 
 ---
 
 ### 36. 飞鸟机场（flyingbird）
 
-飞鸟机场官网地址：[airportgo.org](https://airportgo.org/go.php)
+飞鸟机场官网地址：[fbaff.cc](https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl)
 
 最便宜的订阅有 **15元 100G/月**。
 
@@ -934,13 +934,13 @@ lizione是一家提供优质线路的高性价比机场，采用优质线路架�
 | 黄金套餐 | 500G/月 | 75元 | 203元 | 383元 | 720元 |
 | 钻石套餐 | 1000G/月 | 150元 | 405元 | 765元 | 1440元 |
 
-[👉 立即注册飞鸟机场](https://airportgo.org/go.php)
+[👉 立即注册飞鸟机场](https://fbinv02.fbaff.cc/auth/register?code=tKfsJoVl)
 
 ---
 
 ### 37. 青云梯
 
-青云梯官网地址：[airportgo.org](https://airportgo.org/go.php)
+青云梯官网地址：[qytaff02.cc](https://a09.qytaff02.cc/register?aff=FSYW2vrc)
 
 最便宜的订阅有 **8元 60G/月（年付折算）**。
 
@@ -955,7 +955,7 @@ lizione是一家提供优质线路的高性价比机场，采用优质线路架�
 
 *📌 长期订阅优惠：季付9折｜半年付85折｜年付8折｜两年付70折｜三年付仅需60折！*
 
-[👉 立即注册青云梯](https://airportgo.org/go.php)
+[👉 立即注册青云梯](https://a09.qytaff02.cc/register?aff=FSYW2vrc)
 
 ---
 

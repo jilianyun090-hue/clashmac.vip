@@ -59,7 +59,7 @@ description: "2026性价比机场与便宜机场选择指南：从月均价格�
 
 #### 🥇 极连云 - 综合性价比之王
 
-**官网：** [立即注册](https://haozevpn.jlyvipaff.com/#/?code=6aTAi9bW)
+**官网：** [立即注册](https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW)
 
 **套餐价格：**
 | 套餐 | 月费 | 流量 | 性价比得分 |
@@ -484,7 +484,7 @@ description: "2026性价比机场与便宜机场选择指南：从月均价格�
 如果只推荐3个，我会选择：
 
 🥇 **极连云** - 综合最均衡  
-[立即注册](https://haozevpn.jlyvipaff.com/#/?code=6aTAi9bW)
+[立即注册](https://haozevpn02.jlyvipaff.com/#/?code=6aTAi9bW)
 
 🥈 **光年梯** - 年付性价比最高  
 [立即注册](https://gnt001.gntvipaff.cc/#/?code=j1ufpE44)
