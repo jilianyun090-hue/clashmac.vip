@@ -46,7 +46,7 @@ faq:
 
 ## 各 AI 工具访问教程
 
-- [2026 年 ChatGPT 镜像网站汇总（国内直连可用）](/2026/03/01/chatgpt-mirrors-guide/)
-- [2026 年国内使用 Claude 的方法](/2026/03/01/claude-guide/)
-- [2026 年国内使用 Gemini 的方法（全平台汇总）](/2026/03/01/gemini-in-china/)
-- [Grok 4 使用教程：注册、访问与 API](/2026/03/01/grok-4-tutorial/)
+- [2026 年 ChatGPT（GPT-6 / GPT-6.3 Astra）镜像网站汇总](/2026/03/01/chatgpt-mirrors-guide/)
+- [2026 年国内使用 Claude（Opus 5.5 / Sonnet 5.5 / Fable 5.2）的方法](/2026/03/01/claude-guide/)
+- [2026 年国内使用 Gemini 4 的方法（全平台汇总）](/2026/03/01/gemini-in-china/)
+- [Grok 4 / Grok 4.7 使用教程：注册、访问与 API](/2026/03/01/grok-4-tutorial/)

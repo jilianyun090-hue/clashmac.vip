@@ -1,12 +1,13 @@
 ---
 title: OpenClaw 使用教程 · 全平台安装与订阅配置
 date: 2026-03-01 12:00:00
+updated: 2026-12-16 14:00:00
 tags: [科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程, OpenClaw教程, 开源客户端, 抓取节点]
 categories: [科学上网知识库]
 description: "OpenClaw 使用教程与全平台安装配置指南：系统介绍如何部署与连接 OpenClaw，涵盖环境准备、快速安装、核心订阅与节点配置、Telegram 与 Discord 助手集成以及常见连接故障排查与安全加固步骤，助你快速搭建稳定可靠的本地 AI 智能代理网关。"
 ---
 
-**Openclaw 客户端怎么下载？订阅链接怎么导入？** Openclaw 是目前最流行且高效的科学上网工具之一，支持 VLESS、Reality、Hysteria2、Shadowsocks 等最新翻墙协议。**本文提供 2026 最新 Openclaw 官方安全下载地址、保姆级图文订阅配置教程，以及常见连不上网的排查方法**，帮您轻松搞定全平台设备的科学上网配置，实现高速稳定的网络访问。
+**OpenClaw 本地 AI 网关怎么安装？如何在 Telegram 或 Discord 中随时调用最新大模型？** OpenClaw 是一款本地运行的开源 AI 智能网关，支持对接 GPT-6 / GPT-6.3 Astra、Claude 5 系列、Gemini 4 与 DeepSeek V4.1 等主流模型接口。**本文提供 2026 最新 OpenClaw 快速安装命令、代理环境变量配置教程，以及 bot 无法连接时的常见排查方法**，帮您快速搭建个人多端 AI 助手。
 
 ## OpenClaw 是什么？
 
@@ -16,7 +17,7 @@ OpenClaw 可以被视为一个本地运行的 **AI 智能网关**：
 
 * **多端连接**：向上对接 Telegram、Discord、WhatsApp 等主流聊天平台。
 
-* **模型聚合**：向下连接 GPT-4、Claude 3.5、DeepSeek 等顶级大模型。
+* **模型聚合**：向下连接 **GPT-6 / GPT-6.3 Astra、Claude Opus 5.5 / Fable 5.2、Gemini 4（Neon / Hydrogen）、DeepSeek V4.1** 等最新大模型。
 
 * **极速交互**：你在聊天软件发送指令，Gateway 实时调用模型并返回结果。
 
@@ -135,10 +136,10 @@ openclaw onboard --install-daemon
 
 * **API Key**：粘贴你的密钥。
 
-* **Model ID**：例如 anthropic/claude-3.5-sonnet 或 google/gemini-pro-1.5。
+* **Model ID**：例如 `anthropic/claude-opus-5.5`、`google/gemini-4-neon` 或 `openai/gpt-6.3-astra`（以 OpenRouter 当期模型列表为准）。
 
 [!NOTE]
-更多关于 DeepSeek 或 Gemini 的使用技巧，可参考：[Gemini 在中国使用指南](https://clashmac.vip/2026/02/20/gemini-in-china/)。
+更多关于 DeepSeek 或 Gemini 的使用技巧，可参考：[Gemini 4 在中国使用指南](/2026/03/01/gemini-in-china/)。
 
 ---
 

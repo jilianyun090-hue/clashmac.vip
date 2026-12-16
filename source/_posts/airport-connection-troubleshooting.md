@@ -1,7 +1,7 @@
 ---
 title: 机场突然连不上怎么办？8种原因+完整解决方案（2026版）
 date: 2026-08-25 18:00:00
-updated: 2026-10-06 10:00:00
+updated: 2026-12-16 14:00:00
 tags: [机场故障, 翻墙连不上, 梯子失效, 科学上网, 问题解决, VPN故障, 知识库, 机场推荐, 翻墙, 科学上网教程, 科学上网知识库]
 categories: [科学上网知识库]
 keywords: 机场连不上, 翻墙连不上, 梯子失效, 机场故障, 科学上网问题, VPN连接失败
@@ -233,12 +233,12 @@ WiFi连不上 → 试试手机热点
 
 **更新客户端：**
 
-| 平台 | 客户端 | 最新版本 | 下载地址 |
+| 平台 | 客户端 | 最新参考版本 | 下载地址 |
 |------|--------|---------|---------|
-| Windows | Clash Verge Rev | v2.4.6 | [GitHub](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
-| macOS | ClashX Pro | v1.118.0 | [GitHub](https://github.com/yichengchen/clashX/releases) |
-| Android | FlClash | v0.8.58 | [GitHub](https://github.com/chen08209/FlClash/releases) |
-| iOS | Shadowrocket | v2.2.44 | App Store |
+| Windows / macOS | Clash Verge Rev | v2.6.0（2026年12月） | [GitHub](https://github.com/clash-verge-rev/clash-verge-rev/releases) |
+| Windows / macOS / Android | v2rayN | 7.25.6 | [GitHub](https://github.com/2dust/v2rayN/releases) |
+| Android / 桌面端 | FlClash | v0.9.6（2026年12月） | [GitHub](https://github.com/chen08209/FlClash/releases) |
+| iOS | Shadowrocket | App Store 最新版 | App Store |
 
 **更新后操作：**
 ```

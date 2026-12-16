@@ -92,7 +92,7 @@ description: "2026快连VPN替代方案完整指南：快连（LetsVPN / let's v
 
 ### 1. 极连云（Jilianyun） - 极速IEPL专线首选
 - **特点**：全节点采用端到端 IEPL 企业级专线，不受敏感时期与 GFW 干扰，延迟极低（低至 30ms）。
-- **解封能力**：全节点原生 IP，完美解锁 ChatGPT、Claude 3.5、OpenAI API 及 Netflix/Disney+ 4K。
+- **解封能力**：全节点原生 IP，完美解锁 ChatGPT（GPT-6 系列）、Claude 5、Gemini 4、OpenAI API 及 Netflix/Disney+ 4K。
 - **性价比**：低至 10 元/月起，支持无限制多设备同时在线，提供全平台一键订阅导入。
 - **适合人群**：追求极致速度、AI 开发者、4K 影音爱好者。
 

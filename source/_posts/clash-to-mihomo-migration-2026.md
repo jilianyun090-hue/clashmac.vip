@@ -1,7 +1,7 @@
 ---
 title: Clash已停更，Mihomo才是2026年的正确选择！完整迁移指南
 date: 2026-08-24 14:20:00
-updated: 2026-08-24 14:20:00
+updated: 2026-12-16 14:00:00
 tags: [Clash, Mihomo, Clash Meta, 科学上网, 客户端教程, 翻墙工具, Clash Verge Rev, FlClash, 机场推荐, 翻墙, 科学上网教程]
 categories: [客户端教程]
 keywords: Clash停更, Mihomo, Clash Meta, Clash Verge Rev, Clash迁移, 2026最新客户端, FlClash, Clash for Windows替代, 科学上网客户端
@@ -71,7 +71,7 @@ description: "Clash原版删库停更后用什么代替？Mihomo（原Clash Meta
 - 自动更新订阅，支持多订阅源管理
 - 完全开源，安全可靠
 
-**最新版本：** v2.4.6（2026年3月更新）  
+**最新版本：** v2.6.0（2026年12月更新，以 GitHub Releases 为准）  
 **GitHub仓库：** [clash-verge-rev/clash-verge-rev](https://github.com/clash-verge-rev/clash-verge-rev)（⭐102k stars）
 
 **下载地址：**

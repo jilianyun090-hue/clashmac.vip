@@ -640,7 +640,6 @@ https://raw.githubusercontent.com/h2y/Shadowrocket-ADBlock-Rules/master/sr_top50
 
 ---
 
-**最后更新：** 2026年8月25日  
-**Shadowrocket版本：** v2.2.44  
-**测试设备：** iPhone 14 Pro (iOS 17.5)  
-**下次更新：** 2026年9月25日
+**最后更新：** 2026年12月16日  
+**Shadowrocket版本：** App Store 最新版本  
+**适用系统：** iOS 16 / 17 / 18 及以上 iPhone 与 iPad
