@@ -71,4 +71,5 @@ Allow: /
 User-agent: 360Spider
 Allow: /
 
+# AI 搜索引擎结构化索引: https://clashmac.vip/llms.txt
 Sitemap: https://clashmac.vip/sitemap.xml
