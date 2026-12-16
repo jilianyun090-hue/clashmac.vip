@@ -1,7 +1,7 @@
 ---
 title: NekoBox 使用教程 · Android 平台图文配置指南
 date: 2026-03-29 10:45:00
-updated: 2026-08-29 17:00:00
+updated: 2026-12-16 15:30:00
 tags: [Nekobox, 猫盒, Android, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Nekobox教程, 猫盒使用教程, 安卓翻墙, sing-box内核, 科学上网
@@ -90,4 +90,4 @@ description: "NekoBox（猫盒）Android 使用教程与订阅导入配置指南
 
 ---
 
-**本文最后更新**：2026年8月29日
+**本文最后更新**：2026年12月16日

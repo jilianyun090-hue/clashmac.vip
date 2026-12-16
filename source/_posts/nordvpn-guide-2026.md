@@ -1,7 +1,7 @@
 ---
 title: NordVPN 是什么？官方下载、Windows 设置与免费 VPN 选择指南
 date: 2026-10-18 10:30:00
-updated: 2026-10-18 10:30:00
+updated: 2026-12-16 15:30:00
 tags: [NordVPN, Nord VPN, VPN下载, Free VPN, Windows VPN, 商业VPN, VPN安全, 科学上网知识库, 科学上网教程, 科学上网, 机场推荐, 翻墙]
 categories: [科学上网知识库]
 keywords: nord vpn, nordvpn, nord vpn download, nord vpn free, vpn download, 商业vpn, NordVPN下载, NordVPN Windows

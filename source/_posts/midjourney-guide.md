@@ -1,7 +1,7 @@
 ---
 title: 2026年 Midjourney 使用教程（国内访问 + 订阅方法）
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [AI工具, 科学上网, 机场推荐, 翻墙, 科学上网教程, Midjourney, Midjourney V9, AI绘画, 作图提示词]
 categories: [AI工具]
 description: "Midjourney 使用指南【2026年12月更新】：国内访问与 V9 版本参数全攻略。Midjourney（MJ）已迭代至支持 4K 放大与实时预览的 V9 默认版本，本文详解官网网页版与 Discord 访问方法、镜像平替、合租账号与提示词技巧，助设计师与新手快速出图。"

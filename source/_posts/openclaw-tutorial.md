@@ -1,7 +1,7 @@
 ---
 title: OpenClaw 使用教程 · 全平台安装与订阅配置
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程, OpenClaw教程, 开源客户端, 抓取节点]
 categories: [科学上网知识库]
 description: "OpenClaw 使用教程与全平台安装配置指南：系统介绍如何部署与连接 OpenClaw，涵盖环境准备、快速安装、核心订阅与节点配置、Telegram 与 Discord 助手集成以及常见连接故障排查与安全加固步骤，助你快速搭建稳定可靠的本地 AI 智能代理网关。"
@@ -30,7 +30,7 @@ OpenClaw 可以被视为一个本地运行的 **AI 智能网关**：
 * 重视个人配置安全和工作流可控性的进阶用户。
 
 [!TIP]
-如果你是纯新手，建议先了解[科学上网基础知识](https://clashmac.vip/categories/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E7%9F%A5%E8%AF%86%E5%BA%93/)，确保网络环境通畅后并在继续。
+如果你是纯新手，建议先了解[科学上网基础知识](/categories/%E7%A7%91%E5%AD%A6%E4%B8%8A%E7%BD%91%E7%9F%A5%E8%AF%86%E5%BA%93/)，确保网络环境通畅后再继续。
 
 ---
 
@@ -58,7 +58,7 @@ OpenClaw 本身不直接提供模型服务，你需要接入模型提供商。
 
 Telegram 服务需要稳定的代理环境。请确保你的代理软件正常运行：
 
-* **软件参考**：[机场推荐与软件使用指南](https://clashmac.vip/2026/02/20/airport-recommendations/)。
+* **软件参考**：[机场推荐与软件使用指南](/2026/02/20/airport-recommendations/)。
 
 **终端快速验证：**
 在终端执行以下命令，若返回 200 或 301/302，则说明网络链路正常：
@@ -110,7 +110,7 @@ openclaw onboard --install-daemon
 
 新手建议首选 **Telegram (Bot API)**，配置最简单且文档丰富。
 
-* 若尚未注册，可参考：[Telegram 注册使用完全教程](https://clashmac.vip/2026/03/01/telegram-guide/)。
+* 若尚未注册，可参考：[Telegram 注册使用完全教程](/2026/03/01/telegram-guide/)。
 
 ### 3. 创建 Telegram Bot
 

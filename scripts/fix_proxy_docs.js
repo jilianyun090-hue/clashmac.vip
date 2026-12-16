@@ -148,6 +148,12 @@ function processFile(filepath) {
     content = content.replace(/<h1 class="title-seo">[^<]*<\/h1>/i, '');
     content = content.replace(/<div class="page-title">([^<]*)<\/div>/i, '<h1 class="page-title">$1</h1>');
 
+    const nowIso = new Date(Date.now() + 8 * 3600 * 1000).toISOString().replace(/\.\d{3}Z$/, '+08:00');
+    content = content.replace(
+        /(<meta[^>]+property="article:modified_time"[^>]+content=")[^"]*(")/gi,
+        `$1${nowIso}$2`
+    );
+
     // Replace stale JSON-LD with clean TechArticle + BreadcrumbList
     content = content.replace(/<script type="application\/ld\+json">[\s\S]*?<\/script>/gi, '');
     const titleMatch = content.match(/<title>([\s\S]*?)<\/title>/i);
@@ -160,6 +166,7 @@ function processFile(filepath) {
             '@type': 'TechArticle',
             headline,
             description: descriptionMatch[1].trim(),
+            dateModified: nowIso,
             url: canonicalMatch[1],
             mainEntityOfPage: {
                 '@type': 'WebPage',
@@ -281,9 +288,9 @@ if (typeof hexo !== 'undefined') {
             let sitemapContent = fs.readFileSync(sitemapPath, 'utf8');
             const originalSitemap = sitemapContent;
 
-            // Deployment configs and AI discovery text files are not HTML pages for XML sitemaps.
+            // Deployment configs, AI discovery text files, and noindex tags cloud are excluded from sitemap.
             sitemapContent = sitemapContent.replace(
-                /\s*<url>\s*<loc>https:\/\/clashmac\.vip\/(?:vercel\.json|llms(?:-full)?\.txt|robots\.txt)<\/loc>[\s\S]*?<\/url>/gi,
+                /\s*<url>\s*<loc>https:\/\/clashmac\.vip\/(?:vercel\.json|llms(?:-full)?\.txt|robots\.txt|tags\/?)<\/loc>[\s\S]*?<\/url>/gi,
                 ''
             );
 

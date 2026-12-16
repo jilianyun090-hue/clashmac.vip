@@ -1,7 +1,7 @@
 ---
 title: Urban VPN 是什么？免费 VPN 使用前的隐私、安全与替代方案检查
 date: 2026-10-06 12:00:00
-updated: 2026-10-18 12:00:00
+updated: 2026-12-16 15:30:00
 tags: [Urban VPN, 免费VPN, Free VPN, VPN Free, VPN安全, 浏览器扩展, 隐私保护, 网络安全, 科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程]
 categories: [科学上网知识库]
 keywords: urban vpn, urban vpn free, urban vpn download, free vpn, vpn free, vpn gratis, 免费VPN, 免费VPN安全吗

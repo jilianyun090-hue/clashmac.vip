@@ -1,7 +1,7 @@
 ---
 title: FlClash 使用教程 · Android/桌面端图文指南
 date: 2026-03-29 10:25:00
-updated: 2026-08-29 17:00:00
+updated: 2026-12-16 15:30:00
 tags: [Flclash, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Flclash教程, Flclash下载, Flutter代理客户端, 科学上网, 跨平台翻墙
@@ -93,4 +93,4 @@ description: "FlClash 使用教程与全平台配置指南：基于 Flutter 与 
 
 ---
 
-**本文最后更新**：2026年8月29日
+**本文最后更新**：2026年12月16日

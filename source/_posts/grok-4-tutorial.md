@@ -1,7 +1,7 @@
 ---
 title: Grok 4 使用教程：注册、访问与 API 使用全指南
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [AI工具, 科学上网, 机场推荐, 翻墙, 科学上网教程, Grok 4, Grok 4.7, X平台AI, 推特机器人]
 categories: [AI工具]
 description: "Grok 4 与 Grok 4.7 全面解析：亮点功能、订阅对比与国内使用指南（2026年12月更新）。xAI 的 Grok 4 系列目前已迭代至 Grok 4.7（500K 上下文与多模态能力）及 Grok Imagine 2.0，本文详解官方访问、镜像入口与账号安全提示。"

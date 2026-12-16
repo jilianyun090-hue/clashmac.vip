@@ -100,9 +100,17 @@ for (const file of htmlFiles) {
         }
     }
 
-    for (const match of content.matchAll(/href=["'](\/[^"']*)["']/gi)) {
-        const href = match[1];
-        if (href.startsWith('//')) continue;
+    for (const match of content.matchAll(/href=["']([^"']+)["']/gi)) {
+        let href = match[1];
+        if (/^https?:\/\/(?:www\.)?clashmac\.vip(\/|$)/i.test(href)) {
+            try {
+                href = new URL(href).pathname || '/';
+            } catch {
+                continue;
+            }
+        } else if (!href.startsWith('/') || href.startsWith('//')) {
+            continue;
+        }
         const cleanHref = href.split('#')[0].split('?')[0];
         if (!cleanHref || cleanHref === '/') continue;
         if (/\.(?:css|js|png|jpe?g|webp|svg|ico|gif|xml|txt|json|woff2?|ttf|eot|mp4|pdf)$/i.test(cleanHref)) continue;
@@ -141,7 +149,7 @@ for (const [href, sources] of internalLinks.entries()) {
         path.join(publicDir, decodedPath, 'index.html'),
         path.join(publicDir, decodedPath)
     ];
-    if (!candidates.some(candidate => fs.existsSync(candidate))) {
+    if (!candidates.some(candidate => fs.existsSync(candidate) && fs.statSync(candidate).isFile())) {
         brokenInternalLinks.push({ href, sources: Array.from(sources) });
     }
 }

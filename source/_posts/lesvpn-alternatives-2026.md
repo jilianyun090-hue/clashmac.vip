@@ -1,7 +1,7 @@
 ---
 title: lesvpn怎么样？2026年更好的替代方案推荐
 date: 2026-08-25 11:00:00
-updated: 2026-10-06 10:00:00
+updated: 2026-12-16 15:30:00
 tags: [lesvpn, VPN推荐, 机场推荐, 科学上网, lesvpn替代, 翻墙工具, letsvpn, 翻墙, 科学上网教程]
 categories: [机场推荐]
 keywords: lesvpn, lesvpn怎么样, lesvpn替代, letsvpn, lesvpn评测, lesvpn好用吗, lesvpn价格, 比lesvpn更好的机场
@@ -419,6 +419,6 @@ lesvpn在2020-2022年期间比较活跃，曾经是一些用户的选择。但�
 
 ---
 
-**最后更新：** 2026年8月25日  
+**最后更新：** 2026年12月16日  
 **评测设备：** Windows 11 / 深圳电信100M  
 **声明：** 本文基于真实测试，未收取lesvpn任何广告费用，评价客观公正。

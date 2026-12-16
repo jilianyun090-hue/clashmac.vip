@@ -1,7 +1,7 @@
 ---
 title: 2026年 ChatGPT 镜像网站汇总（国内直连可用）
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [AI工具, 科学上网, 机场推荐, 翻墙, 科学上网教程, ChatGPT, GPT-6, 国内直连镜像, 免费AI]
 categories: [AI工具]
 description: "ChatGPT 镜像网站完全上手指南【2026年12月更新】：汇总国内网络免翻墙直连可用的 ChatGPT 镜像站对比，覆盖 GPT-6、GPT-6.2、GPT-6.3 Astra、Claude 5 与 Gemini 4 等模型，详解注册步骤、安全隐私避坑与官方会员对比，助你稳定使用海外大模型。"

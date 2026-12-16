@@ -1,7 +1,7 @@
 ---
 title: Clash Verge Rev 使用教程 · Windows/Mac 图文指南
 date: 2026-03-29 10:16:32
-updated: 2026-08-29 17:00:00
+updated: 2026-12-16 15:30:00
 tags: [Clash Verge Rev, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Clash Verge Rev, Clash Verge Rev下载, Clash使用教程, 科学上网, 翻墙教程, Mihomo内核
@@ -97,4 +97,4 @@ description: "Clash Verge Rev 是 Clash Verge 的延续版本，是一款基于 
 
 ---
 
-**本文最后更新**：2026年8月29日
+**本文最后更新**：2026年12月16日

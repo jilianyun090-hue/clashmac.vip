@@ -1,7 +1,7 @@
 ---
 title: Shadowrocket（小火箭）使用教程 · iOS 翻墙配置指南
 date: 2026-03-29 10:50:00
-updated: 2026-08-29 17:00:00
+updated: 2026-12-16 15:30:00
 tags: [Shadowrocket, 小火箭, iOS翻墙, 科学上网, 客户端教程, 软件下载教程, 机场推荐, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Shadowrocket教程, 小火箭下载, iOS科学上网, 机场订阅导入, 翻墙APP
@@ -106,4 +106,4 @@ description: "Shadowrocket（小火箭）iOS 苹果手机使用教程：详解�
 
 ---
 
-**本文最后更新**：2026年8月29日
+**本文最后更新**：2026年12月16日

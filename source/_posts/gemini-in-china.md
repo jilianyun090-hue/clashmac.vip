@@ -1,7 +1,7 @@
 ---
 title: 2026年国内使用 Gemini 的方法（全平台汇总）
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [AI工具, 科学上网, 机场推荐, 翻墙, 科学上网教程, Gemini, Gemini 4, Google AI, 国内体验]
 categories: [AI工具]
 description: "2026年国内如何访问和使用谷歌 Gemini（含 Gemini 4 Neon、Hydrogen 与 Gemini Omni）？本文详解国内免翻墙镜像站对比、通过稳定原生 IP 机场科学上网访问官方网页与 App、以及 Google Cloud Gemini API 调用的完整方案。"

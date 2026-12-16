@@ -1,7 +1,7 @@
 ---
 title: 2026梯子软件下载：Windows、Mac、iOS与Android客户端合集
 date: 2026-03-29 10:00:00
-updated: 2026-10-31 11:30:00
+updated: 2026-12-16 15:30:00
 tags: [科学上网, 机场推荐, 翻墙, 科学上网教程, Clash Verge, Shadowrocket, 软件下载, 软件下载教程, 梯子工具, 梯子软件]
 categories: [软件下载教程]
 keywords: 梯子软件下载, 梯子下载, VPN客户端下载, VPN下载, Clash Verge下载, Shadowrocket下载, Android代理客户端, VPN Download, FortiClient download
@@ -231,4 +231,4 @@ sticky: 1000
 
 ---
 
-**本文最后整理**：2026年10月31日
+**本文最后整理**：2026年12月16日

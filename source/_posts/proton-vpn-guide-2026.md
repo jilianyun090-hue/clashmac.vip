@@ -1,7 +1,7 @@
 ---
 title: Proton VPN 是什么？免费版、官方下载、Windows 设置与安全检查
 date: 2026-10-06 11:30:00
-updated: 2026-10-18 11:30:00
+updated: 2026-12-16 15:30:00
 tags: [Proton VPN, 免费VPN, Free VPN, Windows VPN, VPN下载, VPN安全, 商业VPN, 网络安全, 科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程]
 categories: [科学上网知识库]
 keywords: proton vpn, proton vpn free, proton vpn download, proton vpn windows, vpn download, free vpn, vpn free, Proton VPN免费版

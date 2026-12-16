@@ -1,7 +1,7 @@
 ---
 title: Windows 设置安全 VPN 连接教程｜Windows 11/10 配置与故障排查
 date: 2026-10-06 09:00:00
-updated: 2026-10-18 12:20:00
+updated: 2026-12-16 15:30:00
 tags: [Windows VPN, VPN连接, 网络安全, Windows 11, Windows 10, FortiClient, Radmin VPN, 科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程]
 categories: [科学上网知识库]
 keywords: 设置安全 vpn 连接 窗口, set up a secure vpn connection windows, Windows VPN, Windows 11 VPN, Windows 10 VPN, VPN连接失败, VPN安全设置, forticlient vpn, forticlient download, vpn download

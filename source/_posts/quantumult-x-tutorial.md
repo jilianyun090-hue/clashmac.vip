@@ -1,7 +1,7 @@
 ---
 title: Quantumult X 使用教程 · iOS 订阅导入全流程
 date: 2026-03-29 10:55:00
-updated: 2026-08-29 17:00:00
+updated: 2026-12-16 15:30:00
 tags: [Quantumult X, 圈X, iOS翻墙, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Quantumult X教程, 圈X使用教程, iOS科学上网, 高阶代理, 规则重写
@@ -94,4 +94,4 @@ description: "Quantumult X（圈X）是 iOS 平台上备受极客推崇的高阶
 
 ---
 
-**本文最后更新**：2026年8月29日
+**本文最后更新**：2026年12月16日

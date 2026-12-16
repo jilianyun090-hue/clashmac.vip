@@ -1,7 +1,7 @@
 ---
 title: FortiClient VPN 是什么？官方下载、企业连接与常见错误排查
 date: 2026-10-18 09:00:00
-updated: 2026-10-18 09:00:00
+updated: 2026-12-16 15:30:00
 tags: [FortiClient VPN, FortiClient, FortiGate, 企业VPN, VPN下载, Windows VPN, 网络安全, 科学上网知识库, 科学上网教程, 科学上网, 机场推荐, 翻墙]
 categories: [科学上网知识库]
 keywords: forticlient vpn, forticlient download, fortigate vpn, forticlient vpn free, forticlient下载, 企业vpn, 远程办公vpn

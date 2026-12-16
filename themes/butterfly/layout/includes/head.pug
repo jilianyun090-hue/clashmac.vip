@@ -37,7 +37,7 @@ meta(name ="format-detection" content="telephone=no")
 meta(name="theme-color" content=themeColor)
 
 //- Keep thin taxonomy and pagination URLs crawlable for links, but out of the index.
-- var shouldNoindex = globalPageType === 'tag' || globalPageType === 'archive' || globalPageType === '404' || page.current > 1
+- var shouldNoindex = globalPageType === 'tag' || globalPageType === 'archive' || globalPageType === '404' || page.current > 1 || page.type === 'tags' || page.noindex === true
 if shouldNoindex
   meta(name="robots" content="noindex,follow,max-image-preview:large")
 else

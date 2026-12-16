@@ -1,7 +1,7 @@
 ---
 title: 2026年国内使用 Claude 的方法（无需科学上网）
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [AI工具, 科学上网, 机场推荐, 翻墙, 科学上网教程, Claude, Claude 5, 账号解封, 防封号]
 categories: [AI工具]
 description: "Claude 使用指南【2026年12月更新】：国内镜像站与共享账号全攻略。Claude 已迭代至 Claude 5 系列（Haiku 5.5、Sonnet 5.5、Opus 5.5 与 Fable 5.2），支持高达 1M tokens 上下文窗口与极强代码工程能力，本文汇总直连与访问方案。"

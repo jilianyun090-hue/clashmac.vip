@@ -1,7 +1,7 @@
 ---
 title: 2026年被墙网站大全：哪些网站在中国无法访问？
 date: 2026-03-01 12:00:00
-updated: 2026-12-16 14:00:00
+updated: 2026-12-16 15:30:00
 tags: [科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程, GFW科普, 墙外资源, 必备网站]
 categories: [科学上网知识库]
 description: "2026年被墙网站大全与翻墙必备国外网站推荐：系统梳理 Google、YouTube、ChatGPT、Claude、GitHub、X(Twitter)、Telegram 与 Netflix 等在中国大陆无法直接访问的热门服务，并提供科学上网工具搭配与安全访问建议。"
