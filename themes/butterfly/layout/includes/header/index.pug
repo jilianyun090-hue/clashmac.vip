@@ -48,5 +48,6 @@ header#page-header(class=`${headerClassName + isFixedClass}` style=bg_img)
         h1#site-title=page.title || page.tag || page.category
   else
     //- improve seo
-    if globalPageType !== 'post'
+    - var hasVisibleContentH1 = (globalPageType === 'page' && page.title) || ((globalPageType === 'home' || globalPageType === 'category') && (!page.current || page.current === 1))
+    if globalPageType !== 'post' && !hasVisibleContentH1
       h1.title-seo=page.title || page.tag || page.category || config.title

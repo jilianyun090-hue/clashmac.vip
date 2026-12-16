@@ -5,7 +5,7 @@ updated: 2026-08-29 17:00:00
 tags: [Nekobox, 猫盒, Android, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Nekobox教程, 猫盒使用教程, 安卓翻墙, sing-box内核, 科学上网
-description: "Nekobox（猫盒）是基于 sing-box 核心的安卓全能代理客户端，支持几乎所有现代代理协议。本教程详细介绍订阅导入与代理配置流程。 什么是 Nekobox (猫盒)？ Nekobox，因其独特的猫耳图标被广大网友亲切地称为 \"猫盒\"。它是一款基于 sing-box 核心开发的开源代理客户端，"
+description: "NekoBox（猫盒）Android 使用教程与订阅导入配置指南：基于 sing-box 内核的安卓全能开源代理客户端，全面支持 VLESS、Trojan、Hysteria2、TUIC 等现代协议，手把手教安卓手机下载、导入机场订阅与分流设置。"
 ---
 
 **NekoBox (猫盒) 客户端怎么下载？订阅链接怎么导入？** NekoBox (猫盒) 是目前最流行且高效的科学上网工具之一，支持 VLESS、Reality、Hysteria2、Shadowsocks 等最新翻墙协议。**本文提供 2026 最新 NekoBox (猫盒) 官方安全下载地址、保姆级图文订阅配置教程，以及常见连不上网的排查方法**，帮您轻松搞定全平台设备的科学上网配置，实现高速稳定的网络访问。

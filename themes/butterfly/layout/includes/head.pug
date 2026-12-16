@@ -50,7 +50,11 @@ include ./head/Open_Graph.pug
 include ./head/structured_data.pug
 
 !=favicon_tag(theme.favicon || config.favicon)
-link(rel="canonical" href=urlNoIndex(null,config.pretty_urls.trailing_index,config.pretty_urls.trailing_html))
+- var canonicalUrl = urlNoIndex(null,config.pretty_urls.trailing_index,config.pretty_urls.trailing_html)
+link(rel="canonical" href=canonicalUrl)
+if !shouldNoindex
+  link(rel="alternate" hreflang="zh-CN" href=canonicalUrl)
+  link(rel="alternate" hreflang="x-default" href=canonicalUrl)
 
 //- 預解析
 !=partial('includes/head/preconnect', {}, {cache: true})

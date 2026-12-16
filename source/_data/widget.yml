@@ -1,0 +1,17 @@
+bottom:
+  - class_name: card-seo-hub
+    id_name: card-seo-hub
+    name: 核心导览 · 机场与梯子推荐
+    icon: fas fa-compass
+    order: 2
+    html: |
+      <div class="seo-quick-links">
+        <a href="/2026/02/20/airport-recommendations/"><span>🚀 2026 机场推荐总榜（38家对比）</span><span>→</span></a>
+        <a href="/2026/08/25/vpn-ladder-recommendation-2026/"><span>🪜 2026 梯子推荐与VPN选择指南</span><span>→</span></a>
+        <a href="/airport-budget/"><span>💰 便宜机场 / 高性价比推荐</span><span>→</span></a>
+        <a href="/airport-stable/"><span>🛡️ 稳定机场（IEPL/IPLC 专线）</span><span>→</span></a>
+        <a href="/airport-streaming/"><span>🎬 流媒体机场（Netflix/4K）</span><span>→</span></a>
+        <a href="/airport-ai/"><span>🤖 AI 机场（ChatGPT/Claude）</span><span>→</span></a>
+        <a href="/2026/03/29/software/"><span>📱 梯子软件下载与教程合集</span><span>→</span></a>
+        <a href="/2026/09/09/best-ladder-vpn-recommendations-2026/"><span>💡 梯子软件哪个好用？全平台指南</span><span>→</span></a>
+      </div>

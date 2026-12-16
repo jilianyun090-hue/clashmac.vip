@@ -1,4 +1,8 @@
-if theme.structured_data
+if theme.structured_data && theme.structured_data.enable
+  -
+    const siteShortName = config.title.includes(' | ') ? config.title.split(' | ')[0] : config.title
+    const siteHomeUrl = full_url_for('/')
+    const siteLogoUrl = theme.avatar && theme.avatar.img ? full_url_for(theme.avatar.img) : ''
   if page.layout === 'post'
     -
       // https://developers.google.com/search/docs/appearance/structured-data/article
@@ -10,7 +14,7 @@ if theme.structured_data
       const datePublished = page.date.toISOString()
       const dateModified = (page.updated || page.date).toISOString()
       const author = page.copyright_author || config.author
-      const authorHrefVal = page.copyright_author_href || theme.post_copyright.author_href || config.url
+      const authorHrefVal = page.copyright_author_href || theme.post_copyright.author_href || '/about/'
       const authorHref = full_url_for(authorHrefVal)
       const description = strip_html(page.description || page.excerpt || '').replace(/\s+/g, ' ').trim()
       const publisherLogoVal = theme.avatar && theme.avatar.img ? full_url_for(theme.avatar.img) : image
@@ -37,8 +41,8 @@ if theme.structured_data
         }],
         "publisher": {
           "@type": "Organization",
-          "name": config.title,
-          "url": full_url_for('/'),
+          "name": siteShortName,
+          "url": siteHomeUrl,
           "logo": publisherLogoVal ? {
             "@type": "ImageObject",
             "url": publisherLogoVal
@@ -52,8 +56,8 @@ if theme.structured_data
       const crumbs = [{
         "@type": "ListItem",
         "position": 1,
-        "name": config.title.split(' | ')[0],
-        "item": full_url_for('/')
+        "name": siteShortName,
+        "item": siteHomeUrl
       }]
       let crumbPos = 2
       if (page.categories && page.categories.data && page.categories.data.length) {
@@ -93,41 +97,190 @@ if theme.structured_data
       }
     -
 
+  else if globalPageType === 'page' && page.title
+    -
+      const pageUrl = urlNoIndex(null, config.pretty_urls.trailing_index, config.pretty_urls.trailing_html)
+      const isAbout = (page.path || '').includes('about')
+      const pageDesc = strip_html(page.description || config.description).replace(/\s+/g, ' ').trim()
+      const pageJsonLd = {
+        "@context": "https://schema.org",
+        "@type": isAbout ? "AboutPage" : "WebPage",
+        "name": page.title,
+        "url": pageUrl,
+        "description": pageDesc,
+        "inLanguage": config.language || 'zh-CN',
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": config.title,
+          "url": siteHomeUrl
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": siteShortName,
+          "url": siteHomeUrl,
+          "logo": siteLogoUrl ? {
+            "@type": "ImageObject",
+            "url": siteLogoUrl
+          } : undefined
+        }
+      }
+      if (page.date) pageJsonLd.datePublished = page.date.toISOString()
+      if (page.updated || page.date) pageJsonLd.dateModified = (page.updated || page.date).toISOString()
+
+      jsonLdScript = JSON.stringify(pageJsonLd, null, 2)
+
+      breadcrumbScript = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": siteShortName,
+            "item": siteHomeUrl
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": page.title
+          }
+        ]
+      }, null, 2)
+
+      if (page.faq && page.faq.length) {
+        faqScript = JSON.stringify({
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": page.faq.map(item => ({
+            "@type": "Question",
+            "name": item.q,
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": strip_html(item.a || '').replace(/\s+/g, ' ').trim()
+            }
+          }))
+        }, null, 2)
+      }
+    -
+
+  else if globalPageType === 'category' && (!page.current || page.current === 1)
+    -
+      const catUrl = urlNoIndex(null, config.pretty_urls.trailing_index, config.pretty_urls.trailing_html)
+      const catJsonLd = {
+        "@context": "https://schema.org",
+        "@type": "CollectionPage",
+        "name": page.category + ' - ' + siteShortName,
+        "url": catUrl,
+        "inLanguage": config.language || 'zh-CN',
+        "isPartOf": {
+          "@type": "WebSite",
+          "name": config.title,
+          "url": siteHomeUrl
+        }
+      }
+      jsonLdScript = JSON.stringify(catJsonLd, null, 2)
+
+      breadcrumbScript = JSON.stringify({
+        "@context": "https://schema.org",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": siteShortName,
+            "item": siteHomeUrl
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": page.category
+          }
+        ]
+      }, null, 2)
+    -
+
   else if is_home() && (!page.current || page.current === 1)
     -
       // https://developers.google.com/search/docs/appearance/site-names#website
-
-      const baseUrl = config.url;
-      const currentPath = url_for('/');
-      const isRootOrSubdomain = currentPath.split('/').filter(Boolean).length === 0;
+      const currentPath = url_for('/')
+      const isRootOrSubdomain = currentPath.split('/').filter(Boolean).length === 0
 
       if (isRootOrSubdomain) {
-        const domain = new URL(config.url).hostname;
-        const alternateNames = theme.structured_data.alternate_name || [];
+        const domain = new URL(config.url).hostname
+        const alternateNames = Array.isArray(theme.structured_data.alternate_name)
+          ? theme.structured_data.alternate_name.slice()
+          : []
 
-        if (config.subtitle) {
-          alternateNames.push(config.subtitle);
+        if (config.subtitle && !alternateNames.includes(config.subtitle)) {
+          alternateNames.push(config.subtitle)
+        }
+        if (domain && !alternateNames.includes(domain)) {
+          alternateNames.push(domain)
         }
 
-        if (domain) {
-          alternateNames.push(domain);
-        }
-
-        const jsonLd = {
+        const websiteLd = {
           "@context": "https://schema.org",
           "@type": "WebSite",
           "name": config.title,
           "alternateName": alternateNames,
-          "url": full_url_for('/'),
+          "url": siteHomeUrl,
+          "description": config.description,
+          "inLanguage": config.language || 'zh-CN'
         }
 
-        jsonLdScript = JSON.stringify(jsonLd, null, 2)
+        const orgLd = {
+          "@context": "https://schema.org",
+          "@type": "Organization",
+          "name": siteShortName,
+          "url": siteHomeUrl,
+          "description": config.description,
+          "logo": siteLogoUrl ? {
+            "@type": "ImageObject",
+            "url": siteLogoUrl
+          } : undefined,
+          "knowsAbout": [
+            "机场推荐",
+            "梯子推荐",
+            "科学上网",
+            "IEPL专线机场",
+            "IPLC专线机场",
+            "Clash Verge Rev",
+            "Shadowrocket"
+          ]
+        }
+
+        const itemListLd = {
+          "@context": "https://schema.org",
+          "@type": "ItemList",
+          "name": "2026 机场推荐与梯子推荐核心指南",
+          "itemListElement": [
+            { "@type": "ListItem", "position": 1, "name": "2026机场推荐总榜", "url": "https://clashmac.vip/2026/02/20/airport-recommendations/" },
+            { "@type": "ListItem", "position": 2, "name": "2026梯子推荐与VPN梯子选择指南", "url": "https://clashmac.vip/2026/08/25/vpn-ladder-recommendation-2026/" },
+            { "@type": "ListItem", "position": 3, "name": "便宜机场推荐2026", "url": "https://clashmac.vip/airport-budget/" },
+            { "@type": "ListItem", "position": 4, "name": "稳定机场推荐2026", "url": "https://clashmac.vip/airport-stable/" },
+            { "@type": "ListItem", "position": 5, "name": "流媒体机场推荐2026", "url": "https://clashmac.vip/airport-streaming/" },
+            { "@type": "ListItem", "position": 6, "name": "AI机场推荐2026", "url": "https://clashmac.vip/airport-ai/" },
+            { "@type": "ListItem", "position": 7, "name": "2026梯子软件下载合集", "url": "https://clashmac.vip/2026/03/29/software/" }
+          ]
+        }
+
+        jsonLdScript = JSON.stringify(websiteLd, null, 2)
+        orgScript = JSON.stringify(orgLd, null, 2)
+        listScript = JSON.stringify(itemListLd, null, 2)
       }
     -
 
   if typeof jsonLdScript !== 'undefined' && jsonLdScript
     script(type="application/ld+json").
       !{jsonLdScript}
+
+  if typeof orgScript !== 'undefined' && orgScript
+    script(type="application/ld+json").
+      !{orgScript}
+
+  if typeof listScript !== 'undefined' && listScript
+    script(type="application/ld+json").
+      !{listScript}
 
   if typeof breadcrumbScript !== 'undefined' && breadcrumbScript
     script(type="application/ld+json").

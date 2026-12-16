@@ -5,7 +5,7 @@ updated: 2026-08-29 17:00:00
 tags: [Clash Mi, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Clash Mi教程, Clash Mi下载, Mihomo内核, 科学上网, 代理配置
-description: "Clash Mi 是一款专注于高效分流与内核增强的桌面代理工具。它深度集成了 Mihomo (Clash Meta) 内核，为高级用户提供极致性能。 什么是 Clash Mi？ Clash Mi 是一款基于 Mihomo（Clash Meta）核心 的代理客户端，界面简洁、操作直观，"
+description: "Clash Mi 使用教程与订阅导入配置全流程：基于 Mihomo（Clash Meta）核心的轻量级代理客户端，图文详解官方下载、剪贴板导入机场订阅、规则与全局代理模式切换、节点延迟测试及连不上故障排查，新手轻松上手，同时提供主流订阅转换说明与日常稳定使用优化建议。"
 ---
 
 **Clashmi 客户端怎么下载？订阅链接怎么导入？** Clashmi 是目前最流行且高效的科学上网工具之一，支持 VLESS、Reality、Hysteria2、Shadowsocks 等最新翻墙协议。**本文提供 2026 最新 Clashmi 官方安全下载地址、保姆级图文订阅配置教程，以及常见连不上网的排查方法**，帮您轻松搞定全平台设备的科学上网配置，实现高速稳定的网络访问。

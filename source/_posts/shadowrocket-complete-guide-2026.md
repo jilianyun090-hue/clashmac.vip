@@ -5,7 +5,7 @@ updated: 2026-10-06 10:00:00
 tags: [Shadowrocket, 小火箭, iOS翻墙, iPhone翻墙, Shadowrocket教程, 苹果翻墙, 科学上网, 客户端教程, 机场推荐, 翻墙, 科学上网教程]
 categories: [客户端教程]
 keywords: Shadowrocket, 小火箭, Shadowrocket教程, 小火箭教程, iOS翻墙, iPhone翻墙, Shadowrocket配置, 小火箭使用方法
-description: "Shadowrocket（小火箭）完整使用教程：说明正规下载渠道、机场订阅导入、节点选择、规则与全局模式、按应用分流、证书与隐私注意事项，以及 iPhone/iPad 常见连接错误排查。适合首次配置和需要检查现有设置的 iOS 用户。"
+description: "Shadowrocket（小火箭）2026最新版完整使用教程：详解美区 App Store 正规下载渠道、机场订阅链接一键导入、节点延迟测速与切换、规则分流与全局模式、按应用分流、HTTPS 证书与隐私检查，以及 iPhone/iPad 常见连不上或打不开网页故障排查。"
 ---
 
 Shadowrocket（小火箭）是iOS平台最强大、最受欢迎的科学上网工具。如果你刚买了iPhone或iPad，想要翻墙访问YouTube、ChatGPT、Netflix，那么Shadowrocket绝对是最佳选择。

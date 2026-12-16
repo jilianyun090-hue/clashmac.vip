@@ -5,7 +5,7 @@ updated: 2026-10-18 11:00:00
 tags: [Radmin VPN, Hamachi, Hamachi Download, 虚拟局域网, 局域网联机, 远程组网, Windows VPN, 网络安全, 科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程]
 categories: [科学上网知识库]
 keywords: radmin vpn, hamachi, hamachi download, radmin vpn download, tunngle, 虚拟局域网, 异地组网, 局域网联机
-description: "Radmin VPN 和 Hamachi 有什么区别、应该怎么选？本文说明虚拟局域网的工作方式、官方下载安装检查、创建与加入网络、联机游戏和远程协作配置，并整理看不到主机、无法 Ping、延迟高、防火墙拦截等常见故障排查步骤。"
+description: "Radmin VPN 与 Hamachi 有什么区别、联机组网该怎么选？本文详解虚拟局域网工作原理、官方下载安装安全检查、创建与加入局域网、联机游戏及远程协作配置步骤，并系统整理看不到主机、无法 Ping、高延迟和防火墙拦截等故障排查方案。"
 ---
 
 `Radmin VPN` 和 `Hamachi` 都经常出现在 VPN 搜索结果中，但它们的核心用途不是把所有网页流量转发到境外服务器，而是让分散在不同地点的电脑加入同一个**虚拟局域网（Virtual LAN）**。对用户来说，它们更像一根跨越互联网的“虚拟网线”。

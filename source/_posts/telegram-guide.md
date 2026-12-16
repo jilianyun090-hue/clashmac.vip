@@ -70,35 +70,14 @@ Telegram 支持全平台，以下是各平台下载地址：
 
 
 
-平台
-下载方式
-
-
-
-**Android**
-[Google Play](https://play.google.com/store/apps/details?id=org.telegram.messenger) 搜索 Telegram
-
-
-**iOS（iPhone/iPad）**
-App Store 需境外账号，搜索 Telegram
-
-
-**Windows 桌面端**
-[官网下载](https://desktop.telegram.org/)
-
-
-**macOS**
-[官网下载](https://desktop.telegram.org/) 或 Mac App Store
-
-
-**Linux**
-[官网下载](https://desktop.telegram.org/)
-
-
-**网页版**
-[web.telegram.org](https://web.telegram.org/)（部分地区需翻墙）
-
-
+| 平台 | 下载方式 |
+| :--- | :--- |
+| **Android** | [Google Play](https://play.google.com/store/apps/details?id=org.telegram.messenger) 搜索 Telegram |
+| **iOS（iPhone/iPad）** | App Store 需境外账号，搜索 Telegram |
+| **Windows 桌面端** | [官网下载](https://desktop.telegram.org/) |
+| **macOS** | [官网下载](https://desktop.telegram.org/) 或 Mac App Store |
+| **Linux** | [官网下载](https://desktop.telegram.org/) |
+| **网页版** | [web.telegram.org](https://web.telegram.org/)（部分地区需翻墙） |
 
 ---
 
@@ -222,21 +201,11 @@ App Store 需境外账号，搜索 Telegram
 
 
 
-Bot 名称
-用途
-
-
-
-@BotFather
-创建和管理你自己的 Bot
-
-
-@sms_activate_bot
-接码服务
-
-
-@DownloadBot
-下载文件助手
+| Bot 名称 | 用途 |
+| :--- | :--- |
+| @BotFather | 创建和管理你自己的 Bot |
+| @sms_activate_bot | 接码服务 |
+| @DownloadBot | 下载文件助手 |
 
 
 

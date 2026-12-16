@@ -77,7 +77,7 @@ for (const file of htmlFiles) {
     if (!noindex) {
         addToMap(indexableTitles, titles[0], fileName);
         addToMap(indexableDescriptions, descriptions[0], fileName);
-        if (descriptions[0] && descriptions[0].length < 50) {
+        if (descriptions[0] && descriptions[0].length < 120) {
             issues.shortDescriptions.push({ file: fileName, length: descriptions[0].length });
         }
         if (descriptions[0] && descriptions[0].length > 170) {

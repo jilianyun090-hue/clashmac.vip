@@ -5,7 +5,7 @@ updated: 2026-08-29 17:00:00
 tags: [Clash Party, 科学上网, 机场推荐, 客户端教程, 软件下载教程, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Clash Party教程, Clash Party下载, 科学上网, 代理配置, 翻墙教程
-description: "Clash Party 是稳定可靠的 Clash 分支工具，适合追求极致稳定性的用户。本教程详细介绍订阅导入与代理配置流程。 什么是 Clash Party？ Clash Party 是基于开源 Clash 项目深度定制的桌面端分支版。在瞬息万变的网络环境中，它坚持\"稳定大于一切\"的设计理念，"
+description: "Clash Party（Mihomo Party）使用教程与入门配置指南：基于开源 Mihomo 内核的跨平台桌面端代理工具，图文详解官方下载安装、机场订阅链接导入、节点测速切换、规则分流及常见问题排查，适合追求稳定易用的用户，并附上同类客户端对比与连接断流优化建议。"
 ---
 
 **Clash Party 客户端怎么下载？订阅链接怎么导入？** Clash Party 是目前最流行且高效的科学上网工具之一，支持 VLESS、Reality、Hysteria2、Shadowsocks 等最新翻墙协议。**本文提供 2026 最新 Clash Party 官方安全下载地址、保姆级图文订阅配置教程，以及常见连不上网的排查方法**，帮您轻松搞定全平台设备的科学上网配置，实现高速稳定的网络访问。

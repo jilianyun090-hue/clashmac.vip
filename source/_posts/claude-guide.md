@@ -30,33 +30,11 @@ Claude 是 Anthropic 公司推出的顶级 AI 助手，以**超长上下文理�
 
 ### Claude 版本对比
 
-
-
-版本
-定位
-上下文
-特点
-
-
-
-Claude 3.5 Haiku
-轻量快速
-200K
-响应速度快，适合日常任务
-
-
-Claude 3.5 Sonnet
-主力用机
-200K
-平衡速度与智能，综合能力最强
-
-
-Claude 3.5 Opus
-旗舰智能
-200K
-最强推理，适合复杂分析与研究
-
-
+| 版本 | 定位 | 上下文 | 特点 |
+| :--- | :--- | :--- | :--- |
+| Claude 3.5 Haiku | 轻量快速 | 200K | 响应速度快，适合日常任务 |
+| Claude 3.5 Sonnet | 主力用机 | 200K | 平衡速度与智能，综合能力最强 |
+| Claude 3.5 Opus | 旗舰智能 | 200K | 最强推理，适合复杂分析与研究 |
 
 ---
 
@@ -73,29 +51,11 @@ Claude 3.5 Opus
 
 
 
-网站名称
-访问地址
-核心特点
-推荐指数
-
-
-
-**Claude 中文站**
-[点击访问](https://www.claude-chinese.com/)
-专属 Claude 中文站，界面简洁，代码体验最佳
-⭐⭐⭐⭐⭐
-
-
-**蓝鲸AI**
-[点击访问](https://chat.lanjingchat.com/)
-多模型聚合，同时支持 Claude、GPT、Gemini
-⭐⭐⭐⭐⭐
-
-
-**XSimpleChat**
-[点击访问](https://xsimplechat.com/)
-综合体验佳，多设备云同步，支持 Claude 模型
-⭐⭐⭐⭐
+| 网站名称 | 访问地址 | 核心特点 | 推荐指数 |
+| :--- | :--- | :--- | :--- |
+| **Claude 中文站** | [点击访问](https://www.claude-chinese.com/) | 专属 Claude 中文站，界面简洁，代码体验最佳 | ⭐⭐⭐⭐⭐ |
+| **蓝鲸AI** | [点击访问](https://chat.lanjingchat.com/) | 多模型聚合，同时支持 Claude、GPT、Gemini | ⭐⭐⭐⭐⭐ |
+| **XSimpleChat** | [点击访问](https://xsimplechat.com/) | 综合体验佳，多设备云同步，支持 Claude 模型 | ⭐⭐⭐⭐ |
 
 
 

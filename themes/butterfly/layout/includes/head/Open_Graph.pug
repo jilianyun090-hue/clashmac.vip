@@ -1,14 +1,37 @@
+-
+  const categoryDescMap = {
+    '机场推荐': '2026机场推荐与梯子推荐专题：汇总高性价比便宜机场、IEPL与IPLC专线稳定机场、流媒体与AI解锁机场评测，按月均价格、晚高峰稳定性、流量倍率及快连VPN平替需求提供透明选型建议与客户端入门入口，覆盖小流量入门与重度稳定需求，助你快速选出靠谱节点。',
+    '软件下载教程': '2026全平台梯子软件下载与代理客户端教程专栏：覆盖 Windows、macOS、iOS 与 Android 主流工具，包含 Clash Verge Rev、Shadowrocket 小火箭、Clash Mi、NekoBox、v2rayN 与 FlClash 官方下载与订阅导入指南。',
+    '科学上网知识库': '科学上网知识库专题：系统解析机场与传统VPN区别、IPLC与IEPL专线与BGP中转原理、单线程测速方法、机场连不上故障排查、接码平台与Telegram注册指南，涵盖按量付费与月付套餐取舍、防封锁策略及常见报错处理技巧，帮助新手安全稳定上网。',
+    'AI工具': 'AI工具访问与订阅指南专题：汇集国内使用 ChatGPT、Claude、Gemini、Grok 4 与 Midjourney 的实用教程，详解原生IP机场选择、防风控分流规则、账号注册与 API 配置方法，助你稳定使用海外主流 AI 服务。',
+    '流媒体专区': '流媒体专区与解锁攻略专题：提供国内观看 Netflix、Disney+、YouTube Premium 与 Spotify 的完整教程，详解原生IP流媒体机场筛选、Netflix 分级限制解除方法以及合租拼车账号选购避坑与跨区开通建议，助你稳定畅看 4K 高清全区片库。',
+    '客户端教程': '代理客户端进阶配置教程专题：深入对比 Clash 停更后的 Mihomo 内核迁移方案与 Shadowrocket 小火箭规则分流设置，详解 TUN 模式、DNS 防泄漏与多节点策略组配置，提升桌面端与移动端连接稳定性，附带订阅更新失败排查与官方安装包核验指南。',
+    '翻墙软件': '翻墙软件与商业VPN替代方案专题：对比自建代理、机场订阅与快连 LetsVPN 等传统商业软件的协议特征、抗封锁能力及下载安全风险，并提供迁移到稳定高性价比专线机场的实用操作步骤，帮你避开山寨安装包、高价低质节点与频繁断连困扰，实现跨平台稳定访问体验。',
+    '技术教程': '科学上网与代理技术教程专题：通俗解析主流加密代理协议特点、系统代理与规则分流原理、DNS 污染防范及多平台客户端搭配方式，帮助入门用户快速理解翻墙工具的工作机制与安全使用边界，减少因节点误配或软件来源不明导致的断连与隐私泄漏风险，系统提升连接可靠性。'
+  }
+  const coverVal = page.cover_type === 'img' ? page.cover : theme.avatar.img
+  let desc = page.description || page.content || page.title || config.description
+  let ogTitle = page.title || config.title
+  if (globalPageType === 'tag') {
+    desc = '关于标签「' + page.tag + '」的科学上网教程、机场测评与翻墙指南：' + config.description
+    ogTitle = _p('page.tag') + ': ' + page.tag
+  } else if (globalPageType === 'category') {
+    desc = categoryDescMap[page.category] || ('「' + page.category + '」分类收录本站机场推荐、梯子选购、客户端教程与故障排查文章，持续更新帮助读者按需求快速筛选稳定方案。')
+    ogTitle = _p('page.category') + ': ' + page.category
+  } else if (globalPageType === 'archive') {
+    desc = '所有文章归档列表' + (page.year ? '（' + page.year + '年' + (page.month ? page.month + '月' : '') + '）' : '') + '：' + config.description
+    ogTitle = '文章归档' + (page.year ? '（' + page.year + '年' + (page.month ? page.month + '月' : '') + '）' : '')
+  }
+  if (page.current > 1) {
+    desc = desc + '（第' + page.current + '页）'
+    ogTitle = ogTitle + ' - 第' + page.current + '页'
+  }
+  desc = strip_html(desc).replace(/\s+/g, ' ').trim()
 if theme.Open_Graph_meta.enable
   -
-    const coverVal = page.cover_type === 'img' ? page.cover : theme.avatar.img
-    let desc = page.description || page.content || page.title || config.description
-    if (globalPageType === 'tag') desc = '关于标签「' + page.tag + '」的科学上网教程、机场测评与翻墙指南：' + config.description
-    else if (globalPageType === 'category') desc = '「' + page.category + '」分类收录本站相关教程、工具指南、故障排查与选购知识，按发布时间持续更新，帮助读者快速找到对应主题的实用内容。'
-    else if (globalPageType === 'archive') desc = '所有文章归档列表' + (page.year ? '（' + page.year + '年' + (page.month ? page.month + '月' : '') + '）' : '') + '：' + config.description
-    if (page.current > 1) desc = desc + '（第' + page.current + '页）'
-    desc = strip_html(desc).replace(/\s+/g, ' ').trim()
     let ogOption = Object.assign({
       type: globalPageType === 'post' ? 'article' : 'website',
+      title: ogTitle,
       image: coverVal ? full_url_for(coverVal) : '',
       description: desc,
       fb_admins: theme.facebook_comments.user_id || '',
@@ -17,11 +40,5 @@ if theme.Open_Graph_meta.enable
   -
   != open_graph(ogOption)
 else
-  - let description = page.description || page.content || page.title || config.description
-  - if (globalPageType === 'tag') description = '关于标签「' + page.tag + '」的科学上网教程、机场测评与翻墙指南：' + config.description
-  - else if (globalPageType === 'category') description = '「' + page.category + '」分类收录本站相关教程、工具指南、故障排查与选购知识，按发布时间持续更新，帮助读者快速找到对应主题的实用内容。'
-  - else if (globalPageType === 'archive') description = '所有文章归档列表' + (page.year ? '（' + page.year + '年' + (page.month ? page.month + '月' : '') + '）' : '') + '：' + config.description
-  - if (page.current > 1) description = description + '（第' + page.current + '页）'
-  - description = strip_html(description).replace(/\s+/g, ' ').trim()
-  if description
-    meta(name="description" content=truncate(description, 160))
+  if desc
+    meta(name="description" content=truncate(desc, 160))

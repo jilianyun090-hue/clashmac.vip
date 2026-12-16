@@ -5,7 +5,7 @@ updated: 2026-08-29 17:00:00
 tags: [Shadowrocket, 小火箭, iOS翻墙, 科学上网, 客户端教程, 软件下载教程, 机场推荐, 翻墙, 科学上网教程]
 categories: [软件下载教程]
 keywords: Shadowrocket教程, 小火箭下载, iOS科学上网, 机场订阅导入, 翻墙APP
-description: "Shadowrocket，俗称\"小火箭\"，是 iOS 平台上用户群体最大、上手最简单的代理软件。即使是完全的新手，也能在 3 分钟内完成配置。 什么是 Shadowrocket (小火箭)？ Shadowrocket（俗称小火箭） 是一款运行于 iOS / iPadOS 平台的老牌代理客户端，"
+description: "Shadowrocket（小火箭）iOS 苹果手机使用教程：详解美区 App Store 下载渠道、机场订阅链接一键导入、节点延迟测速切换、规则分流配置与常见无法连接排查，支持 VLESS/Trojan/SS 等协议，3 分钟轻松上手 iPhone 科学上网。"
 ---
 
 **Shadowrocket (小火箭) 客户端怎么下载？订阅链接怎么导入？** Shadowrocket (小火箭) 是目前最流行且高效的科学上网工具之一，支持 VLESS、Reality、Hysteria2、Shadowsocks 等最新翻墙协议。**本文提供 2026 最新 Shadowrocket (小火箭) 官方安全下载地址、保姆级图文订阅配置教程，以及常见连不上网的排查方法**，帮您轻松搞定全平台设备的科学上网配置，实现高速稳定的网络访问。

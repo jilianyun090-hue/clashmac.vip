@@ -5,7 +5,7 @@ updated: 2026-10-31 10:40:00
 tags: [科学上网知识库, 科学上网, 机场推荐, 翻墙, 科学上网教程, 传统VPN, 机场对比, 新手避坑, 场景选购]
 categories: [科学上网知识库]
 keywords: 翻墙VPN, VPN机场, 机场VPN, VPN梯子, 机场和VPN的区别, VPN类型, VPN隐私, 机场选择
-description: "翻墙VPN和机场有什么区别？本文比较机场订阅、商业VPN、企业VPN与代理工具的协议、分流、隐私、价格和适用场景，并提供按需求选择的检查清单。"
+description: "翻墙VPN和机场有什么区别？本文从底层协议（SS/Trojan/VLESS 对比 OpenVPN/WireGuard）、抗封锁能力、智能规则分流、流媒体与 ChatGPT 解锁、隐私安全、价格和适用人群全面比较机场订阅、商业VPN与自建节点，并提供选购检查清单。"
 ---
 
 > [!NOTE]

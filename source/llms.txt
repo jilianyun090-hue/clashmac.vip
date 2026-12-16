@@ -1,0 +1,45 @@
+# ClashMac (https://clashmac.vip/)
+
+> 2026 机场推荐、梯子推荐、高性价比专线对比与全平台科学上网客户端教程知识库。本站不运营机场、不出售节点，专注透明客观的服务筛选标准、测速方法与客户端配置指南。
+
+## 核心推荐专题 (Core Hubs)
+
+- [2026 机场推荐总榜（38 家对比）](https://clashmac.vip/2026/02/20/airport-recommendations/): 按预算、线路类型（IEPL/IPLC 专线与中转）、晚高峰稳定性、流量倍率与流媒体/AI 解锁率全面对比主流机场。
+- [2026 梯子推荐与 VPN 梯子选择指南](https://clashmac.vip/2026/08/25/vpn-ladder-recommendation-2026/): 区分机场、商业 VPN 与自建节点，按预算（7–30元/月）与场景筛选稳定梯子。
+- [便宜机场推荐 2026](https://clashmac.vip/airport-budget/): 月付 6–15 元高性价比便宜机场对比与低价避坑核对清单。
+- [稳定机场推荐 2026](https://clashmac.vip/airport-stable/): IPLC / IEPL 国际内网专线与晚高峰（20:00–24:00）不掉速方案。
+- [流媒体机场推荐 2026](https://clashmac.vip/airport-streaming/): 原生 IP 解锁 Netflix 4K、Disney+、HBO Max、YouTube Premium 与 TikTok。
+- [AI 机场推荐 2026](https://clashmac.vip/airport-ai/): 原生纯净 IP 稳定访问 ChatGPT、Claude、Gemini 与 Grok。
+
+## 热门机场评测 (Featured Airport Reviews)
+
+- [极连云评测 (Jilianyun)](https://clashmac.vip/2026/11/03/jilianyun-review/): IEPL 专线，8 元 60G/月起步（年付约 6 元/月），全节点无倍率不限速不限设备数，解锁 Netflix 与 ChatGPT。
+- [飞猫云评测 (Feimaoyun)](https://clashmac.vip/2026/11/03/feimaoyun-review/): 全 IPLC 企业专线，最高 2.5Gbps，全节点 x1 倍率，学生版年付 84 元（≈7 元/月），原生 IP 解锁流媒体。
+- [光年梯评测 (Guangnianti)](https://clashmac.vip/2026/11/03/guangnianti-review/): 自有机房专线，限时年付小包 59G/月折合 7.42 元/月，支持 ChatGPT 原生 IP 与主流流媒体。
+- [云图评测 (Yuntu)](https://clashmac.vip/2026/11/03/yuntu-review/): 金融级专线，25 元 150G/月起步（优惠码 yt88 享 8 折），全 1 倍率，24H 稳定解锁全平台。
+
+## 梯子软件与客户端图文教程 (Proxy Clients & Tutorials)
+
+- [2026 梯子软件下载合集](https://clashmac.vip/2026/03/29/software/): Windows、macOS、iOS 与 Android 客户端官方下载入口汇总。
+- [梯子软件哪个好用？全平台客户端指南](https://clashmac.vip/2026/09/09/best-ladder-vpn-recommendations-2026/): 按系统、协议与隐私安全检查挑选合适客户端。
+- [Clash Verge Rev 使用教程](https://clashmac.vip/docs/proxy/clash-verge-rev/): Windows / macOS 首选开源 Mihomo 客户端。
+- [Clash Mi 使用教程](https://clashmac.vip/docs/proxy/clash-mi/): 轻量级 Mihomo 客户端导入与分流教程。
+- [Shadowrocket（小火箭）使用教程](https://clashmac.vip/docs/proxy/shadowrocket/): iOS 经典代理工具完整订阅导入教程。
+- [NekoBox for Android 使用教程](https://clashmac.vip/docs/proxy/nekobox/): 基于 sing-box 内核的安卓多协议代理客户端教程。
+- [v2rayN 使用教程](https://clashmac.vip/docs/proxy/v2rayn/) / [FlClash 使用教程](https://clashmac.vip/docs/proxy/flclash/) / [Clash Meta for Android 教程](https://clashmac.vip/docs/proxy/clash-meta-for-android/) / [Quantumult X 教程](https://clashmac.vip/docs/proxy/quantumult-x/)
+
+## 科学上网知识库与常见故障排查 (Knowledge Base)
+
+- [机场突然连不上怎么办？8 种原因排查](https://clashmac.vip/2026/08/25/airport-connection-troubleshooting/)
+- [为什么便宜机场 1000G 不如贵的 100G](https://clashmac.vip/2026/04/25/why-airports-cheap-1000g-vs-expensive-100g/)
+- [新手如何选择机场？防跑路避坑指南](https://clashmac.vip/2026/03/01/how-to-choose-airport/)
+- [机场线路科普：IPLC、CN2、BGP 区别](https://clashmac.vip/2026/03/01/airport-routes-difference/)
+- [高速机场测速：单线程与晚高峰判断](https://clashmac.vip/2026/03/25/airport-speed-analysis/)
+- [快连 VPN（LetsVPN）停运真相与平替方案](https://clashmac.vip/2026/04/28/letsvpn-shutdown-2026/)
+- [接码平台推荐（SMSPool / 5SIM / SMS-Man）](https://clashmac.vip/2026/03/01/sms-verification-platforms/)
+- [Telegram（纸飞机）注册与使用教程](https://clashmac.vip/2026/03/01/telegram-guide/)
+
+## 站点信息 (About)
+
+- [关于 ClashMac 与评测透明说明](https://clashmac.vip/about/)
+- Sitemap: https://clashmac.vip/sitemap.xml

@@ -2,6 +2,26 @@ mixin indexPostUI()
   - const indexLayout = theme.index_layout
   - const masonryLayoutClass = [6, 7].includes(indexLayout) ? 'masonry' : ''
   #recent-posts.recent-posts.nc(class=masonryLayoutClass)
+    if globalPageType === 'home' && (!page.current || page.current === 1)
+      .seo-hub-intro
+        h1.seo-hub-title 2026 机场推荐、梯子推荐与科学上网指南
+        p.seo-hub-desc 收录稳定高性价比机场推荐、梯子推荐、IEPL/IPLC 专线对比、流媒体（Netflix/Disney+）与 AI 工具（ChatGPT/Claude/Gemini）解锁指南，以及全平台 Clash / Shadowrocket / NekoBox 客户端图文教程。
+        .seo-hub-links
+          a(href='/2026/02/20/airport-recommendations/') 🚀 2026机场推荐总榜
+          a(href='/2026/08/25/vpn-ladder-recommendation-2026/') 🪜 2026梯子推荐指南
+          a(href='/airport-budget/') 💰 便宜机场
+          a(href='/airport-stable/') 🛡️ 稳定机场
+          a(href='/airport-streaming/') 🎬 流媒体机场
+          a(href='/airport-ai/') 🤖 AI机场
+          a(href='/2026/03/29/software/') 📱 梯子软件下载
+    else if globalPageType === 'category' && (!page.current || page.current === 1)
+      .seo-hub-intro
+        h1.seo-hub-title= `${page.category}：精选专题与实用指南`
+        p.seo-hub-desc= `浏览「${page.category}」栏目全部精选文章，涵盖 2026 机场推荐、梯子选择、线路评测与全平台客户端配置教程，帮助你快速定位适合自身需求与预算的方案。`
+        .seo-hub-links
+          a(href='/2026/02/20/airport-recommendations/') 🚀 机场推荐总榜
+          a(href='/2026/08/25/vpn-ladder-recommendation-2026/') 🪜 梯子推荐指南
+          a(href='/2026/03/29/software/') 📱 软件下载合集
     .recent-post-items
       each article, index in page.posts.data
         .recent-post-item

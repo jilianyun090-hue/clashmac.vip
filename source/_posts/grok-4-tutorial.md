@@ -54,39 +54,13 @@ description: "Grok 4 全面解析：亮点功能、订阅对比与国内使用�
 
 ## 如何抢先体验最新版 Grok 4？
 
-    目前 Grok 4 主要通过三种方式开放使用权限，通常基于付费订阅。具体方案如下（以官方页面为准）：
+目前 Grok 4 主要通过三种方式开放使用权限，通常基于付费订阅。具体方案如下（以官方页面为准）：
 
-                订阅类型
-
-                月付价格
-
-                功能亮点
-
-                适用人群
-
-                SuperGrok
-
-                $30
-
-                解锁 Grok 4 标准功能，包括 Grok Ani、DeepSearch 和编程支持
-
-                常规用户及进阶使用者
-
-                SuperGrok Heavy
-
-                $300
-
-                支持 Grok 4 Heavy 多智能体模型，适合复杂推理或大规模数据处理
-
-                专业开发者和高性能需求用户
-
-                X Premium+
-
-                $40
-
-                通过 X 平台或应用访问 Grok 4，功能与 SuperGrok 类似
-
-                X 平台日常用户
+| 订阅类型 | 月付价格 | 功能亮点 | 适用人群 |
+| :--- | :--- | :--- | :--- |
+| SuperGrok | $30 | 解锁 Grok 4 标准功能，包括 Grok Ani、DeepSearch 和编程支持 | 常规用户及进阶使用者 |
+| SuperGrok Heavy | $300 | 支持 Grok 4 Heavy 多智能体模型，适合复杂推理或大规模数据处理 | 专业开发者和高性能需求用户 |
+| X Premium+ | $40 | 通过 X 平台或应用访问 Grok 4，功能与 SuperGrok 类似 | X 平台日常用户 |
 
 ### 国内用户如何使用 Grok 4
 
@@ -110,20 +84,10 @@ description: "Grok 4 全面解析：亮点功能、订阅对比与国内使用�
 
 对于大多数用户，使用国内聚合 AI 平台是最简单的方式——无需翻墙、无需注册海外账号，直接体验 Grok 核心对话能力。
 
-            网站名称
-            访问地址
-            核心特点
-            推荐指数
-
-            **蓝鲸AI**
-            [点击访问](https://chat.lanjingchat.com)
-            多模型聚合，支持 Grok、GPT、Claude、Gemini 等主流模型
-            ⭐⭐⭐⭐⭐
-
-            **XSimpleChat**
-            [点击访问](https://xsimplechat.com)
-            综合体验佳，操作简单，新手友好，多设备云同步
-            ⭐⭐⭐⭐
+| 网站名称 | 访问地址 | 核心特点 | 推荐指数 |
+| :--- | :--- | :--- | :--- |
+| **蓝鲸AI** | [点击访问](https://chat.lanjingchat.com) | 多模型聚合，支持 Grok、GPT、Claude、Gemini 等主流模型 | ⭐⭐⭐⭐⭐ |
+| **XSimpleChat** | [点击访问](https://xsimplechat.com) | 综合体验佳，操作简单，新手友好，多设备云同步 | ⭐⭐⭐⭐ |
 
 ### 方式二：共享 / 独享账号（直连官方）
 
